@@ -1,0 +1,10 @@
+# Odoo specific
+config/
+addons/
+
+# Environment files
+.env
+
+# Docker volumes
+odoo-web-data/
+odoo-db-data/
