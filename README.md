@@ -62,3 +62,8 @@ Puedes personalizar la configuración:
 2. **Agregar módulos personalizados**: Coloca tus módulos en la carpeta `./addons`
 3. **Configuración personalizada**: Coloca tu archivo de configuración en `./config`
 
+### Nota de Seguridad
+
+⚠️ **Importante**: Esta configuración usa credenciales por defecto para facilitar el desarrollo local. 
+**NO uses esta configuración en producción sin cambiar las contraseñas** en `docker-compose.yml` o usando variables de entorno.
+
